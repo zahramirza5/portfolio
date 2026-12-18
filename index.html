@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zahra Yousuf — WordPress Developer, Elementor Specialist & Front-End Developer with 3+ years of experience building responsive, SEO-friendly websites for clients in Canada, the UAE, and Pakistan." />
+  <title>Zahra Yousuf — WordPress &amp; Elementor Developer</title>
+
+  <!-- Google Fonts: DM Sans + Inter + Cormorant Garamond (editorial accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Sticky Top Header (#0D0D0D) -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Zahra Yousuf Home">
+        <span class="brand-wordmark">
+          <span class="brand-top">Zahra</span>
+          <span class="brand-bottom">Yousuf</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">HOME</a></li>
+        <li><a href="#about" class="nav-link">ABOUT</a></li>
+        <li><a href="#services" class="nav-link">SERVICES</a></li>
+        <li><a href="#skills" class="nav-link">SKILLS</a></li>
+        <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+        <li><a href="#contact" class="nav-link">CONTACT</a></li>
+      </ul>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="brand-wordmark">
+          <span class="brand-top">Zahra</span>
+          <span class="brand-bottom">Yousuf</span>
+        </span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+        <li><a href="#services" class="mobile-nav-link">My Services</a></li>
+        <li><a href="#skills" class="mobile-nav-link">My Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">My Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact Me</a></li>
+      </ul>
+      <a href="#contact" class="pill-btn pill-btn-gold mobile-drawer-cta">LET&rsquo;S HAVE A CHAT</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <!-- Fixed Floating Contact Action Button (mirrors reference bottom-left trigger) -->
+  <a href="#contact" class="floating-mail-btn" aria-label="Jump to Contact Form" title="Start a WordPress Project">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </a>
+
+  <main>
+    <!-- ===================================================================
+         1. HOME / ASYMMETRIC EDITORIAL HERO (#070707)
+         =================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-left">
+          <p class="hero-eyebrow reveal-up" style="--delay: 0.05s;">
+            &ldquo;TURNING REQUIREMENTS INTO REVENUE-READY WEBSITES&rdquo;
+          </p>
+
+          <h1 class="hero-title reveal-up" style="--delay: 0.14s;">
+            Strategy-Led,<br />
+            Conversion-Driven,<br />
+            <span class="gold-accent">WordPress</span><br />
+            Obsessed.
+          </h1>
+
+          <div class="hero-bottom-block reveal-up" style="--delay: 0.28s;">
+            <p class="hero-desc">
+              I&rsquo;m <strong>Zahra Yousuf</strong>, a WordPress &amp; Elementor developer with 3+ years of experience building responsive, SEO-friendly websites for clients across Canada, the UAE, and Pakistan&mdash;helping businesses look credible, attract more clients, and convert traffic into revenue.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#services" class="pill-btn pill-btn-light">LEARN MORE</a>
+              <a href="#projects" class="pill-btn pill-btn-gold-outline">VIEW PROJECTS</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Asymmetric Arch-Rounded Portrait (border-radius: 101px 0 0 0) -->
+        <div class="hero-right reveal-right" style="--delay: 0.2s;">
+          <div class="hero-photo-frame">
+            <img
+              src="assets/hero-portrait.jpg"
+              alt="Zahra Yousuf — WordPress Developer in studio"
+              class="hero-photo"
+              loading="eager"
+            />
+            <div class="hero-photo-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>WordPress &bull; Elementor &bull; Front-End</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ===================================================================
+         4. MY SERVICES / WHAT I OFFER (#FFFFFF — Staggered 40px Cards)
+         =================================================================== -->
+    <section id="services" class="services-section section-light">
+      <div class="container">
+        <div class="section-heading-centered">
+          <span class="section-tag-dark reveal-up">MY SERVICES</span>
+          <h2 class="editorial-h2 dark-ink reveal-up">What I Offer</h2>
+          <p class="section-sub-dark reveal-up">
+            End-to-end WordPress and front-end development tailored to elevate your brand and generate more client inquiries.
+          </p>
+        </div>
+
+        <div class="staggered-services-grid">
+          <!-- Card 1 -->
+          <article class="offer-card reveal-up" style="--delay: 0.05s;">
+            <span class="offer-num">01</span>
+            <h3>WordPress Website Development</h3>
+            <p>
+              Custom, responsive, SEO-friendly WordPress websites built for speed, security, and effortless content updates as your business grows.
+            </p>
+            <a href="#contact" class="offer-link select-service-btn" data-service="WordPress Website Development">
+              <span>LEARN MORE</span>
+              <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 2 (staggered) -->
+          <article class="offer-card offer-stagger reveal-up" style="--delay: 0.14s;">
+            <span class="offer-num">02</span>
+            <h3>Elementor Website Design</h3>
+            <p>
+              Pixel-accurate Elementor Pro builds from Figma or PSD designs&mdash;clean, bloat-free, and matching your exact brand identity.
+            </p>
+            <a href="#contact" class="offer-link select-service-btn" data-service="Elementor Website Design">
+              <span>LEARN MORE</span>
+              <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="offer-card reveal-up" style="--delay: 0.22s;">
+            <span class="offer-num">03</span>
+            <h3>Business Websites</h3>
+            <p>
+              Credible, modern company websites designed to communicate value quickly, build trust, and turn visitors into booked client calls.
+            </p>
+            <a href="#contact" class="offer-link select-service-btn" data-service="Business Websites">
+              <span>LEARN MORE</span>
+              <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Card 4 (staggered) -->
+          <article class="offer-card offer-stagger reveal-up" style="--delay: 0.3s;">
+            <span class="offer-num">04</span>
+            <h3>Landing Page Design</h3>
+            <p>
+              High-converting campaign and service landing pages with sharp visual hierarchy, fast load times, and persuasive lead-capture flows.
+            </p>
+            <a href="#contact" class="offer-link select-service-btn" data-service="Landing Page Design">
+              <span>LEARN MORE</span>
+              <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- 5th Service: Website Redesign Banner Card -->
+        <article class="offer-banner-card reveal-up">
+          <div class="offer-banner-left">
+            <span class="offer-num">05 / TRANSFORMATION</span>
+            <h3>Website Redesign</h3>
+            <p>
+              Outgrowing an outdated, slow, or low-converting site? I audit UX bottlenecks, refresh the design system, and rebuild your WordPress presence for higher speed, mobile polish, and stronger revenue performance.
+            </p>
+          </div>
+          <div class="offer-banner-right">
+            <a href="#contact" class="pill-btn pill-btn-gold select-service-btn" data-service="Website Redesign">
+              REQUEST A REDESIGN &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. MY SKILLS & RESUME EXPERIENCE (#0D0D0D)
+         =================================================================== -->
+    <section id="skills" class="skills-section section-dark">
+      <div class="container">
+        <div class="skills-top-row">
+          <div>
+            <span class="section-tag-gold reveal-up">MY SKILLS &amp; TRACK RECORD</span>
+            <h2 class="editorial-h2 light-ink reveal-up">
+              Technical Craft Backed by <span class="gold-accent">3+ Years</span> of Delivery
+            </h2>
+          </div>
+          <p class="skills-lead reveal-up">
+            Hands-on WordPress, Elementor, and front-end engineering combined with formal training in Mass Communication, Software Engineering (ACCP Prime), and Graphic Design.
+          </p>
+        </div>
+
+        <div class="skills-experience-grid">
+          <!-- Left: Technical Skills -->
+          <div class="skills-column reveal-up">
+            <h3 class="sub-column-title">Core Capabilities</h3>
+
+            <div class="skill-group">
+              <div class="skill-item">
+                <div class="skill-label-row">
+                  <span>WordPress &amp; Elementor Pro</span>
+                  <span class="gold-accent">98%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label-row">
+                  <span>PSD / Figma to WordPress</span>
+                  <span class="gold-accent">96%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="96"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label-row">
+                  <span>HTML5, CSS3 &amp; Bootstrap</span>
+                  <span class="gold-accent">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label-row">
+                  <span>JavaScript (Interactive UI)</span>
+                  <span class="gold-accent">88%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label-row">
+                  <span>Responsive Design &amp; On-Page SEO</span>
+                  <span class="gold-accent">94%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="94"></div></div>
+              </div>
+            </div>
+
+            <div class="tools-chips" aria-label="Tools and Skills">
+              <span>WordPress</span>
+              <span>Elementor</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Bootstrap</span>
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>PSD to WordPress</span>
+              <span>On-Page SEO</span>
+              <span>Website Maintenance</span>
+              <span>Website Updating</span>
+            </div>
+
+            <!-- Education Block from Resume -->
+            <div class="education-box">
+              <span class="section-tag-gold">EDUCATION &amp; CERTIFICATIONS</span>
+              <ul>
+                <li><strong>Virtual University</strong> &mdash; Bachelor&rsquo;s in Mass Communication</li>
+                <li><strong>Aptech Learning Institute</strong> &mdash; ACCP Prime Certification</li>
+                <li><strong>Memon Federation</strong> &mdash; Graphic Design Certification</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Resume Professional Experience -->
+          <div class="experience-timeline reveal-up">
+            <h3 class="sub-column-title">Professional Experience</h3>
+
+            <div class="timeline-list">
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">11/2025 &ndash; 04/2026</span>
+                  <span class="timeline-loc">Dubai &bull; Remote (Part-time)</span>
+                </div>
+                <h4>Digital Engagement &amp; Web Specialist &mdash; Finrubah Solutions</h4>
+                <p>Managed digital engagement and website tasks for a Dubai-based company, collaborating independently across international time zones.</p>
+              </article>
+
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">11/2024 &ndash; 10/2025</span>
+                  <span class="timeline-loc">Karachi &bull; On-site</span>
+                </div>
+                <h4>WordPress Developer &mdash; 9 To 5 Digital Solutions</h4>
+                <p>Developed and maintained responsive WordPress websites according to client requirements, building fast, mobile-friendly Elementor layouts that are easy to manage.</p>
+              </article>
+
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">10/2023 &ndash; 10/2024</span>
+                  <span class="timeline-loc">Dubai &bull; Remote</span>
+                </div>
+                <h4>WordPress Developer &mdash; Brandin Marketing</h4>
+                <p>Converted PSD designs into pixel-accurate responsive WordPress websites using Elementor for UAE marketing clients, tailored to each brand&rsquo;s identity.</p>
+              </article>
+
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">01/2023 &ndash; 01/2024</span>
+                  <span class="timeline-loc">Canada &bull; Remote</span>
+                </div>
+                <h4>WordPress Developer &mdash; GoBrig</h4>
+                <p>Built and customized WordPress websites from PSD designs using Elementor while collaborating remotely with an international team to meet agreed deadlines.</p>
+              </article>
+
+              <article class="timeline-card timeline-compact">
+                <div class="timeline-meta">
+                  <span class="timeline-date">05/2021 &ndash; 12/2023</span>
+                  <span class="timeline-loc">Karachi</span>
+                </div>
+                <h4>Earlier Roles: Graphic Designer (HAWK Marketing) &bull; Social Media Manager (Dotman Tech) &bull; Frontend Developer (QF Network)</h4>
+                <p>Built responsive HTML/CSS/Bootstrap pages and crafted cohesive digital marketing visuals &amp; social brand strategies.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. MY PROJECTS / SELECTED WORDPRESS PORTFOLIO (#FFFFFF)
+         =================================================================== -->
+    <section id="projects" class="projects-section section-light">
+      <div class="container">
+        <div class="projects-header-row">
+          <div>
+            <span class="section-tag-dark reveal-up">MY PROJECTS</span>
+            <h2 class="editorial-h2 dark-ink reveal-up">Selected Live Websites</h2>
+          </div>
+
+          <div class="project-filters reveal-up" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+            <button type="button" class="filter-pill" data-filter="business" role="tab" aria-selected="false">Business Sites</button>
+            <button type="button" class="filter-pill" data-filter="landing" role="tab" aria-selected="false">Service &amp; Landing</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: FinRubah -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor business">
+            <div class="project-preview preview-dark-gold">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">finrubah.ae</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">UAE Fintech &amp; AI Compliance</span>
+                <h4>FinRubah Solutions</h4>
+                <p>WordPress &bull; Elementor &bull; Demo Funnel &amp; FAQ</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Elementor</span>
+                <span class="p-impact">UAE Live Production</span>
+              </div>
+              <h3>FinRubah &mdash; AI E-Invoicing &amp; VAT (UAE)</h3>
+              <p>Built with WordPress &amp; Elementor featuring custom brand styling, a Request a Demo popup flow, 5-step process showcase, ERP integration highlights, and interactive FAQ accordions.</p>
+              <div class="project-actions-row">
+                <a href="https://finrubah.ae/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="finrubah">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: MA Agencies -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor business">
+            <div class="project-preview preview-ivory-gold">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">maagencies.net</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Shipping &amp; Logistics</span>
+                <h4>M.A. Agencies</h4>
+                <p>WordPress &bull; Elementor &bull; Corporate Build</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Business Site</span>
+                <span class="p-impact">Pakistan Logistics</span>
+              </div>
+              <h3>M.A. Agencies &mdash; Freight &amp; Clearing</h3>
+              <p>Corporate WordPress &amp; Elementor build for a clearing, forwarding, and shipping provider in Karachi with ISO certification highlights, service metrics, and inquiry contact details.</p>
+              <div class="project-actions-row">
+                <a href="http://maagencies.net/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="maagencies">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: PureNest -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor landing">
+            <div class="project-preview preview-obsidian">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">purenest2.webdemodesigns.com</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Home &amp; Lifestyle Brand</span>
+                <h4>PureNest</h4>
+                <p>WordPress &bull; Elementor &bull; Responsive Design</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Elementor</span>
+                <span class="p-impact">Custom UI Build</span>
+              </div>
+              <h3>PureNest</h3>
+              <p>Modern WordPress &amp; Elementor website tailored with clean visual hierarchy, crisp typography, mobile-friendly sections, and straightforward client content management.</p>
+              <div class="project-actions-row">
+                <a href="https://purenest2.webdemodesigns.com/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="purenest">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Virtuoso Consulting -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor business">
+            <div class="project-preview preview-warm-stone">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">virtuosoconsulting.zamtechsolutions.com.au</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Australian Consulting</span>
+                <h4>Virtuoso Consulting</h4>
+                <p>WordPress &bull; Elementor &bull; Corporate Advisory</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">Elementor &bull; Business Site</span>
+                <span class="p-impact">Australia Build</span>
+              </div>
+              <h3>Virtuoso Consulting (Australia)</h3>
+              <p>Executive consulting WordPress website designed for clarity, authority positioning, and seamless inquiry capture across desktop and mobile devices.</p>
+              <div class="project-actions-row">
+                <a href="https://virtuosoconsulting.zamtechsolutions.com.au/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="virtuoso">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: JPod Enterprises -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress business">
+            <div class="project-preview preview-dark-gold">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">jpodenterprises1.webdemodesigns.com</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Enterprise Services</span>
+                <h4>JPod Enterprises</h4>
+                <p>WordPress &bull; Business Architecture</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Business Site</span>
+                <span class="p-impact">Responsive Build</span>
+              </div>
+              <h3>JPod Enterprises</h3>
+              <p>Structured WordPress business website showcasing company services cleanly with persuasive call-to-action sections and fast mobile responsiveness.</p>
+              <div class="project-actions-row">
+                <a href="https://jpodenterprises1.webdemodesigns.com/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="jpod">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Implementation IQ -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor business">
+            <div class="project-preview preview-ivory-gold">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">implementationiq.com</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Consulting &amp; Strategy</span>
+                <h4>Implementation IQ</h4>
+                <p>WordPress &bull; Elementor &bull; B2B Platform</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Elementor</span>
+                <span class="p-impact">Live B2B Site</span>
+              </div>
+              <h3>Implementation IQ</h3>
+              <p>Professional B2B WordPress website crafted to communicate enterprise capabilities, guide prospective clients cleanly, and support scalable updates.</p>
+              <div class="project-actions-row">
+                <a href="https://implementationiq.com/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="implementationiq">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: Hostinger Live Showcase -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress elementor landing">
+            <div class="project-preview preview-obsidian">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">blueviolet-dolphin-609966.hostingersite.com</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Custom Web Showcase</span>
+                <h4>Featured Client Build</h4>
+                <p>WordPress &bull; Elementor &bull; Responsive UI</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">Elementor &bull; Landing &amp; Business</span>
+                <span class="p-impact">Live Hostinger Build</span>
+              </div>
+              <h3>Custom Brand Showcase</h3>
+              <p>Pixel-accurate WordPress &amp; Elementor website crafted with modern section rhythm, responsive mobile layouts, and clear visitor conversion flow.</p>
+              <div class="project-actions-row">
+                <a href="https://blueviolet-dolphin-609966.hostingersite.com/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="hostingerbuild">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: Makkah Pharmacy -->
+          <article class="project-card-editorial reveal-up" data-category="wordpress business landing">
+            <div class="project-preview preview-warm-stone">
+              <div class="mini-browser-top">
+                <span></span><span></span><span></span>
+                <span class="mini-url">makkahpharmacy.com</span>
+              </div>
+              <div class="mini-screen">
+                <span class="mini-badge">Healthcare &amp; Pharmacy</span>
+                <h4>Makkah Pharmacy</h4>
+                <p>WordPress &bull; Healthcare Presence</p>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-tags-row">
+                <span class="p-cat">WordPress &bull; Business Site</span>
+                <span class="p-impact">Live Healthcare Site</span>
+              </div>
+              <h3>Makkah Pharmacy</h3>
+              <p>Clean, accessible healthcare and pharmacy website built on WordPress with clear patient service details, mobile usability, and easy updates.</p>
+              <div class="project-actions-row">
+                <a href="https://makkahpharmacy.com/" target="_blank" rel="noopener noreferrer" class="offer-link">
+                  <span>VISIT LIVE SITE</span>
+                  <span class="offer-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" class="offer-link case-study-btn" data-open-project="makkahpharmacy">
+                  <span>PROJECT OVERVIEW</span>
+                  <span class="offer-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Live Client Websites Directory -->
+        <div class="more-live-sites reveal-up">
+          <span class="more-sites-label">More Live Websites Built:</span>
+          <div class="more-sites-pills">
+            <a href="https://finrubah.ae/" target="_blank" rel="noopener noreferrer">finrubah.ae &#8599;</a>
+            <a href="http://maagencies.net/" target="_blank" rel="noopener noreferrer">maagencies.net &#8599;</a>
+            <a href="https://purenest2.webdemodesigns.com/" target="_blank" rel="noopener noreferrer">purenest2.webdemodesigns.com &#8599;</a>
+            <a href="https://virtuosoconsulting.zamtechsolutions.com.au/" target="_blank" rel="noopener noreferrer">virtuosoconsulting.zamtechsolutions.com.au &#8599;</a>
+            <a href="https://jpodenterprises1.webdemodesigns.com/" target="_blank" rel="noopener noreferrer">jpodenterprises1.webdemodesigns.com &#8599;</a>
+            <a href="https://implementationiq.com/" target="_blank" rel="noopener noreferrer">implementationiq.com &#8599;</a>
+            <a href="https://blueviolet-dolphin-609966.hostingersite.com/" target="_blank" rel="noopener noreferrer">blueviolet-dolphin-609966.hostingersite.com &#8599;</a>
+            <a href="https://makkahpharmacy.com/" target="_blank" rel="noopener noreferrer">makkahpharmacy.com &#8599;</a>
+            <a href="https://elite-money.co.uk/" target="_blank" rel="noopener noreferrer">elite-money.co.uk &#8599;</a>
+            <a href="https://roofmossrescue.com.au/" target="_blank" rel="noopener noreferrer">roofmossrescue.com.au &#8599;</a>
+            <a href="https://avenuebillingservices.us/" target="_blank" rel="noopener noreferrer">avenuebillingservices.us &#8599;</a>
+            <a href="https://elitedriving.school/" target="_blank" rel="noopener noreferrer">elitedriving.school &#8599;</a>
+            <a href="https://sharjahdubaiexpress.com/" target="_blank" rel="noopener noreferrer">sharjahdubaiexpress.com &#8599;</a>
+            <a href="https://raheem.pk/" target="_blank" rel="noopener noreferrer">raheem.pk &#8599;</a>
+            <a href="https://www.pinnaclesuccess.coach/" target="_blank" rel="noopener noreferrer">pinnaclesuccess.coach &#8599;</a>
+            <a href="https://alanwarpaperhub.com/" target="_blank" rel="noopener noreferrer">alanwarpaperhub.com &#8599;</a>
+            <a href="https://aquanum.net/" target="_blank" rel="noopener noreferrer">aquanum.net &#8599;</a>
+            <a href="https://lalagcarlift.com/" target="_blank" rel="noopener noreferrer">lalagcarlift.com &#8599;</a>
+            <a href="http://epicoinv.com/" target="_blank" rel="noopener noreferrer">epicoinv.com &#8599;</a>
+            <a href="http://safejourneyco.com/" target="_blank" rel="noopener noreferrer">safejourneyco.com &#8599;</a>
+            <a href="http://mikhailathorne.com/" target="_blank" rel="noopener noreferrer">mikhailathorne.com &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. ABOUT ME / MEET ZAHRA (#070707 — Mirrors "Meet Angel")
+         =================================================================== -->
+    <section id="about" class="meet-section section-dark-deep">
+      <div class="container meet-grid">
+        <div class="meet-content">
+          <span class="section-tag-gold reveal-up">ABOUT ME</span>
+          <h2 class="editorial-h2 light-ink reveal-up">Meet Zahra <span class="gold-accent">3+ Years Experience</span></h2>
+
+          <p class="meet-paragraph reveal-up">
+            Zahra Yousuf is a dedicated WordPress &amp; Elementor developer based in Karachi with <strong>3+ years of experience</strong> creating responsive, SEO-friendly websites for businesses and marketing agencies in Canada, the UAE, and Pakistan.
+          </p>
+          <p class="meet-paragraph reveal-up">
+            Combining a Bachelor&rsquo;s degree in Mass Communication, ACCP Prime software training from Aptech, and a background in Graphic Design and Digital Engagement, Zahra bridges visual storytelling with clean front-end engineering (HTML5, CSS3, JavaScript, Bootstrap) so every site looks refined and drives real client conversions.
+          </p>
+          <p class="meet-paragraph reveal-up">
+            Whether translating complex PSD/Figma layouts into effortless Elementor builds or redesigning a brand&rsquo;s flagship website, she prides herself on clear communication, remote cross-timezone reliability, and websites delivered on time.
+          </p>
+
+          <div class="meet-meta-strip reveal-up">
+            <div>
+              <span class="meta-k">Experience</span>
+              <span class="meta-v">3+ Years of Experience</span>
+            </div>
+            <div>
+              <span class="meta-k">Location</span>
+              <span class="meta-v">Karachi (Remote Worldwide)</span>
+            </div>
+            <div>
+              <span class="meta-k">Languages</span>
+              <span class="meta-v">English &amp; Urdu</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="pill-btn pill-btn-light-outline reveal-up">WORK WITH ZAHRA</a>
+        </div>
+
+        <div class="meet-photo-col reveal-up">
+          <div class="meet-photo-frame">
+            <img
+              src="assets/about-portrait.jpg"
+              alt="Zahra Yousuf portrait in warm studio lighting"
+              class="meet-photo"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. TEAMS & AGENCIES MARQUEE (#FFFFFF — Mirrors "They believe in us")
+         =================================================================== -->
+    <section class="clients-section section-light" aria-label="Companies and Agencies">
+      <div class="container">
+        <h2 class="editorial-h2 dark-ink centered reveal-up">Teams &amp; Agencies I&rsquo;ve Built With</h2>
+      </div>
+
+      <div class="logo-marquee-wrap">
+        <div class="logo-marquee-track">
+          <div class="marquee-item"><span class="m-name">FINRUBAH SOLUTIONS</span><span class="m-sub">Dubai</span></div>
+          <div class="marquee-item"><span class="m-name">9 TO 5 DIGITAL</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item"><span class="m-name">BRANDIN MARKETING</span><span class="m-sub">Dubai</span></div>
+          <div class="marquee-item"><span class="m-name">GOBRIG</span><span class="m-sub">Canada</span></div>
+          <div class="marquee-item"><span class="m-name">HAWK MARKETING</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item"><span class="m-name">DOTMAN TECH</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item"><span class="m-name">QF NETWORK</span><span class="m-sub">Karachi</span></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">FINRUBAH SOLUTIONS</span><span class="m-sub">Dubai</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">9 TO 5 DIGITAL</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">BRANDIN MARKETING</span><span class="m-sub">Dubai</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">GOBRIG</span><span class="m-sub">Canada</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">HAWK MARKETING</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">DOTMAN TECH</span><span class="m-sub">Karachi</span></div>
+          <div class="marquee-item" aria-hidden="true"><span class="m-name">QF NETWORK</span><span class="m-sub">Karachi</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. CONTACT ME / LET'S HAVE A CHAT! (#070707 — Mirrors Pre-Footer CTA)
+         =================================================================== -->
+    <section id="contact" class="chat-section section-dark-deep">
+      <div class="container chat-grid">
+        <div class="chat-left">
+          <span class="section-tag-gold reveal-up">CONTACT ME</span>
+          <h2 class="editorial-h2 light-ink reveal-up">Let&rsquo;s Have a Chat!</h2>
+          <p class="chat-lead reveal-up">Ready to upgrade your WordPress website and attract more clients?</p>
+          <p class="chat-desc reveal-up">
+            Whether you need a fresh WordPress build, an Elementor conversion from Figma/PSD, or a revenue-focused website redesign, send a message and I&rsquo;ll respond within 24 hours.
+          </p>
+
+          <div class="direct-contact-list reveal-up">
+            <div class="dc-row">
+              <span class="dc-label">Email</span>
+              <div class="dc-val-wrap">
+                <a href="mailto:zahrayousufmirza@gmail.com" id="contactEmailText">zahrayousufmirza@gmail.com</a>
+                <button type="button" class="copy-pill" id="copyEmailBtn">Copy</button>
+              </div>
+            </div>
+            <div class="dc-row">
+              <span class="dc-label">Phone / WhatsApp</span>
+              <a href="tel:+923303819162">+92 330 3819162</a>
+            </div>
+            <div class="dc-row">
+              <span class="dc-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/zahra-yousuf" target="_blank" rel="noopener noreferrer">linkedin.com/in/zahra-yousuf</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-right reveal-up">
+          <div class="contact-form-panel">
+            <form id="contactForm" class="contact-form" action="https://formsubmit.co/zahrayousufmirza@gmail.com" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="New portfolio inquiry for Zahra Yousuf" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+              <div class="form-two">
+                <div class="f-group">
+                  <label for="clientName">Your Name</label>
+                  <input type="text" id="clientName" name="name" placeholder="Full name" required />
+                  <span class="field-error" id="nameError"></span>
+                </div>
+                <div class="f-group">
+                  <label for="clientEmail">Email Address</label>
+                  <input type="email" id="clientEmail" name="email" placeholder="you@business.com" required />
+                  <span class="field-error" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-two">
+                <div class="f-group">
+                  <label for="serviceSelect">Service Needed</label>
+                  <select id="serviceSelect" name="service" required>
+                    <option value="" disabled selected>Select a WordPress service...</option>
+                    <option value="WordPress Website Development">WordPress Website Development</option>
+                    <option value="Elementor Website Design">Elementor Website Design</option>
+                    <option value="Business Websites">Business Websites</option>
+                    <option value="Landing Page Design">Landing Page Design</option>
+                    <option value="Website Redesign">Website Redesign</option>
+                  </select>
+                  <span class="field-error" id="serviceError"></span>
+                </div>
+                <div class="f-group">
+                  <label for="budgetSelect">Timeline / Scope</label>
+                  <select id="budgetSelect" name="timeline">
+                    <option value="1-2 Weeks (Landing Page)">1&ndash;2 Weeks (Landing Page)</option>
+                    <option value="2-4 Weeks (Business Site)" selected>2&ndash;4 Weeks (Business Site)</option>
+                    <option value="Full Website Redesign">Full Website Redesign</option>
+                    <option value="Ongoing Maintenance / Retainer">Ongoing Maintenance</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="f-group">
+                <label for="projectMessage">Project Details</label>
+                <textarea id="projectMessage" name="message" rows="4" placeholder="Tell me about your website, target audience, or share a Figma/PSD/site link..." required></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="pill-btn pill-btn-gold btn-full">SEND INQUIRY &rarr;</button>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                <span class="success-check" aria-hidden="true">&#10003;</span>
+                <p id="formSuccessText"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       11. MINIMAL DARK FOOTER (#0D0D0D — Mirrors Angel Socials Footer)
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col">
+          <h4>NAVIGATION</h4>
+          <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>SERVICES</h4>
+          <ul>
+            <li><a href="#contact" class="select-service-btn" data-service="WordPress Website Development">WordPress Development</a></li>
+            <li><a href="#contact" class="select-service-btn" data-service="Elementor Website Design">Elementor Design</a></li>
+            <li><a href="#contact" class="select-service-btn" data-service="Business Websites">Business Websites</a></li>
+            <li><a href="#contact" class="select-service-btn" data-service="Landing Page Design">Landing Page Design</a></li>
+            <li><a href="#contact" class="select-service-btn" data-service="Website Redesign">Website Redesign</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>CONNECT:</h4>
+          <div class="footer-social-circles">
+            <a href="https://www.linkedin.com/in/zahra-yousuf" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">in</a>
+            <a href="mailto:zahrayousufmirza@gmail.com" class="social-circle" aria-label="Email">&#9993;</a>
+            <a href="tel:+923303819162" class="social-circle" aria-label="Phone">&#9742;</a>
+          </div>
+          <p class="footer-location">Karachi &bull; Serving Canada, UAE &amp; Worldwide</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-brand">
+        <div class="footer-signature">
+          <span class="brand-top">Zahra</span>
+          <span class="brand-bottom">Yousuf</span>
+        </div>
+
+        <form class="quick-email-form" id="quickEmailForm">
+          <input
+            type="email"
+            id="quickEmailInput"
+            placeholder="Enter your email to start a WordPress project :)"
+            aria-label="Enter your email to start a WordPress project"
+            required
+          />
+          <button type="submit">YES PLEASE &rarr;</button>
+        </form>
+
+        <p class="footer-copy">&copy; <span id="currentYear">2026</span> Zahra Yousuf. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close case study">&times;</button>
+      <span class="section-tag-gold" id="modalCategory">CASE STUDY</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <div class="modal-impact" id="modalResult">Result Metric</div>
+
+      <div class="modal-two-col">
+        <div class="modal-box">
+          <h4>The Challenge</h4>
+          <p id="modalChallenge"></p>
+        </div>
+        <div class="modal-box">
+          <h4>WordPress Solution</h4>
+          <p id="modalSolution"></p>
+        </div>
+      </div>
+
+      <div class="modal-deliv">
+        <h4>Key Deliverables</h4>
+        <ul id="modalDeliverables"></ul>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-gold" id="modalLiveLink">VISIT LIVE SITE &#8599;</a>
+        <a href="#contact" class="pill-btn pill-btn-light-outline" id="modalInquireBtn">BUILD SOMETHING SIMILAR</a>
+        <button type="button" class="pill-btn pill-btn-light-outline" id="modalDismissBtn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
